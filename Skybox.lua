@@ -1185,7 +1185,7 @@ function Skybox:BuildSkyboxSection(Tab)
         Values = Names,
         Default = self.Selected,
         Search = true,
-        Variant = "Menu",
+        Variant = "Field",
         Callback = function(Value) self.Selected = Value end
     })
 
